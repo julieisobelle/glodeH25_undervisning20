@@ -2,9 +2,6 @@
 body {
   height: 100svh;
   margin: 0;
-}
-
-body {
   display: flex;
   flex-direction: column;
 }
