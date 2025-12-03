@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="no">
+  <head>
+    <title>Hjem</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+
+  <body>
+    <header class="header">
+      <p class="logo">JH</p>
+
+      <nav>
+        <ul class="navList">
+          <a href="#section-1" class="navLink">
+            <li>Item</li>
+          </a>
+
+          <a href="#section-2" class="navLink">
+            <li>Item</li>
+          </a>
+
+          <a href="#section-3" class="navLink">
+            <li>Item</li>
+          </a>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main">
+      <form class="dynamicList">
+        <h1>Dynamisk liste</h1>
+        <label for="textInput">
+          Skriv noe her
+          <input
+            type="text"
+            class="textInput"
+            name="textInput"
+            id="textInput"
+            placeholder="Eksempel: Brød, vaske gulv, hund, etc"
+          />
+        </label>
+
+        <div class="buttonContainer">
+          <button id="addFront">Legg til forran</button>
+          <button id="removeFront">Fjern forran</button>
+          <button id="addBack">Legg til bak</button>
+          <button id="removeBack">Fjern bak</button>
+        </div>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <div class="credits">
+        <p>Laget av Julie Hauge</p>
+        <p>
+          Besøk min
+          <a href="https://github.com/julieisobelle">github</a>
+          for å se andre koder jeg har laget for tidligere undervisninger
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
